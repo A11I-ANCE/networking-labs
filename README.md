@@ -1,4 +1,3 @@
-# networking-labs
 # Networking Labs
 
 Hands-on networking labs built in Cisco Packet Tracer as part of my studies in network engineering and cloud computing at Covenant University.
